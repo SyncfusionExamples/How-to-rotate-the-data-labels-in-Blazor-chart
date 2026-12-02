@@ -1,14 +1,58 @@
-# How-to-rotate-the-data-labels-in-Blazor-chart
+# How to rotate data labels in Syncfusion Blazor Chart
 
-This article explains how to rotate the data labels in Blazor Chart Component.
+## Overview
 
-**Rotating data labels in Blazor chart**
+This sample demonstrates how to rotate data labels in a Syncfusion [Blazor Charts](https://www.syncfusion.com/blazor-components/blazor-charts) column chart. The implementation binds a collection of weather report data to a column series and displays data labels directly within each column using the built-in chart data label feature.
 
-[Blazor Chart](https://www.syncfusion.com/blazor-components/blazor-charts) provides the support to rotate data label. Data label can be rotated by setting the  [EnableRotation](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartDataLabel.html#Syncfusion_Blazor_Charts_ChartDataLabel_EnableRotation) property to **true** and by setting the angle(in degrees) to the [Angle](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartDataLabel.html#Syncfusion_Blazor_Charts_ChartDataLabel_Angle) property of [ChartDataLabel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartDataLabel.html#Syncfusion_Blazor_Charts_ChartDataLabel__ctor).
+It provides the support to rotate data label. Data label can be rotated by setting the  [EnableRotation](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartDataLabel.html#Syncfusion_Blazor_Charts_ChartDataLabel_EnableRotation) property to **true** and by setting the angle(in degrees) to the [Angle](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartDataLabel.html#Syncfusion_Blazor_Charts_ChartDataLabel_Angle) property of [ChartDataLabel](https://help.syncfusion.com/cr/blazor/Syncfusion.Blazor.Charts.ChartDataLabel.html#Syncfusion_Blazor_Charts_ChartDataLabel__ctor).
 
-The following Code example illustrates this.
+## Features
 
-**Index.razor**
+- **Rotated data labels** - Demonstrates how to rotate chart data labels to improve readability and presentation.
+- **Custom label orientation** - Allows data labels to be displayed at different angles based on visualization requirements.
+- **Enhanced label visibility** - Reduces label overlap when displaying large datasets or densely populated data points.
+- **Improved Chart readability** - Makes axis and data labels easier to interpret in scenarios with limited display space.
+- **Flexible data label configuration** - Supports customizing data label appearance, alignment, and rotation settings.
+- **Space optimization** - Maximizes the usage of chart area by efficiently positioning labels without obscuring data.
+- **Interactive data presentation** - Combines rotated labels with chart features such as tooltips, legends, and data markers.
+- **Customizable visualization experience** - Enables developers to tailor label orientation to specific reporting and dashboard needs.
+- **Syncfusion chart integration** - Showcases data label customization capabilities available in the Syncfusion Blazor Chart component.
+
+## Prerequisites
+
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
+
+## How to run the project
+
+**Visual Studio 2026**:
+
+* Checkout this project to a location in your disk.
+* Open the project (`DataLabelRotation.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
+
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `DataLabelRotation.csproj` file is located.
+* Restore the project dependencies:
+
+```bash
+dotnet restore
+```
+
+* Run the application:
+
+```bash
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
+
+## Code example
 
 ```cshtml 
 
@@ -55,12 +99,6 @@ The following screenshot illustrates the output of the above code snippet.
 
 ![Roatated datalabel](/datalabel-rotation.png)
 
-**Conclusion**
+## References
 
-I hope you enjoyed learning how to rotate data label of Blazor Chart Component.
-
-You can refer to our [Blazor Chart feature tour](https://www.syncfusion.com/blazor-components/blazor-charts) page to know about its other groundbreaking feature representations and [documentation](https://blazor.syncfusion.com/documentation/chart/getting-started), and how to quickly get started for configuration specifications. You can also explore our [Blazor Chart example](https://blazor.syncfusion.com/demos/chart/line?theme=bootstrap5) to understand how to create and manipulate data.
-
-For current customers, you can check out our components from the [License and Downloads](https://www.syncfusion.com/sales/teamlicense) page. If you are new to Syncfusion, you can try our 30-day [free trial](https://www.syncfusion.com/downloads/blazor) to check out our other controls.
-
-If you have any queries or require clarifications, please let us know in the comments section below. You can also contact us through our [support forums](https://www.syncfusion.com/forums), [support portal](https://support.syncfusion.com/create), or [feedback portal](https://www.syncfusion.com/feedback/blazor-components?control=charts). We are always happy to assist you!
+* **Documentation**: https://help.syncfusion.com/chart-sdk/blazor/charts/data-labels
